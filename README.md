@@ -1,2 +1,0 @@
-# GadhingA
-SSSSS
